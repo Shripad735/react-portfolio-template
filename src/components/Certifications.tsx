@@ -1,11 +1,21 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
+import gcpPcaBadge from "../assets/images/professional-cloud-architect-certification.webp";
 import gcpAceBadge from "../assets/images/associate-cloud-engineer-certification.png";
 import awsCcpBadge from "../assets/images/aws-certified-cloud-practitioner.png";
 import "../assets/styles/Certifications.scss";
 
 const certifications = [
+  {
+    name: "Google Cloud Certified Professional Cloud Architect",
+    issuer: "Google Cloud",
+    level: "Professional level",
+    credentialUrl:
+      "https://www.credly.com/badges/33935ae5-8908-4f55-a9cf-57d1608936ea/public_url",
+    badgeImage: gcpPcaBadge,
+    badgeAlt: "Google Cloud Certified Professional Cloud Architect badge",
+  },
   {
     name: "Google Cloud Certified Associate Cloud Engineer",
     issuer: "Google Cloud",
@@ -32,7 +42,7 @@ function Certifications() {
       <div className="section-head certifications-header">
         <p className="page-eyebrow">Credentials</p>
         <h1>Certifications</h1>
-        <p>Two cloud certificates that support my everyday cloud work.</p>
+        <p>Three cloud certifications that support my everyday cloud work.</p>
       </div>
 
       <div className="certifications-grid">

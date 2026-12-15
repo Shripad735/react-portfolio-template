@@ -1,6 +1,8 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUpRightFromSquare, faCode } from "@fortawesome/free-solid-svg-icons";
+import thinklet from "../assets/images/thinklet.png";
+import loom from "../assets/images/loom.png";
 import trafficBuddy from "../assets/images/trafficbuddy.png";
 import projectPlanner from "../assets/images/project-tracker.png";
 import shareplate from "../assets/images/Shareplate.png";
@@ -25,6 +27,39 @@ interface ProjectData {
 }
 
 const projects: ProjectData[] = [
+  {
+    title: "Thinklet - Private Notes & To-Do Lists",
+    description:
+      "Privacy-first notes and to-dos: guest mode, encrypted sync, shareable links, and screenshots.",
+    image: thinklet,
+    tags: [
+      "JavaScript",
+      "Web Crypto",
+      "AES-256-GCM",
+      "PBKDF2",
+      "Local-first",
+      "Encrypted Sync",
+      "Share Links",
+    ],
+    liveUrl: "https://thinklet.cv/",
+  },
+  {
+    title: "Loom - Markdown & JSON Editor",
+    description:
+      "Native 1.4 MB Rust editor for Markdown and JSON on Windows, with Read, Edit, and Split views plus live JSON validation.",
+    image: loom,
+    tags: [
+      "Rust",
+      "Windows",
+      "Markdown",
+      "JSON",
+      "WebView2",
+      "Desktop App",
+      "Native",
+    ],
+    liveUrl: "https://shripad735.github.io/loom/",
+    githubUrl: "https://github.com/Shripad735/loom",
+  },
   {
     title: "Traffic Buddy PC-City",
     description:
